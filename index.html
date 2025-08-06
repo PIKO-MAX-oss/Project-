@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dark-mode">
+  <header>
+    <h1>Smart AI - التحليل الذكي</h1>
+  </header>
+
+  <main>
+    <div class="chart-container">
+      <canvas id="marketChart"></canvas>
+    </div>
+
+    <div class="controls">
+      <select id="assetSelector">
+        <option value="BTCUSDT">BTC/USDT</option>
+        <option value="ETHUSDT">ETH/USDT</option>
+        <option value="EURUSD">EUR/USD</option>
+        <option value="AAPL">AAPL (Apple Stock)</option>
+      </select>
+      <button onclick="runSmartAnalysis()">تحليل ذكي</button>
+    </div>
+
+    <div class="analysis-box" id="gptResult">
+      <p>نتائج التحليل الذكي ستظهر هنا...</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
